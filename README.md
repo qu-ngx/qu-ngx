@@ -9,7 +9,7 @@ $ systemctl status me
 ● me.prevs - SWE Intern @ Microsoft, others..
  
 $ ls ~/stack
-lang-tools-os/     C/C++ Python C#/Java linux/Mac  kubernetes docker prometheus/grafana OTEL
+lang-os-tools/     C/C++ Python C#/Java - linux/mac - k8s docker prom/grafana/OTEL eBPF
 ```
  
 **old opensource works:**
