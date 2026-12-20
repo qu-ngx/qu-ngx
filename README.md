@@ -5,7 +5,7 @@ $ whoami
 qungx (quang nguyen) · SWE / infra / platform engineer
  
 $ systemctl status me
-● me.interest - Operating Systems / Databases / Runtime / Distributed Systems
+● me.interest - Operating Systems / Databases / Distributed Systems
 ● me.prevs - SWE Intern @ Microsoft, others..
  
 $ ls ~/stack
